@@ -1,0 +1,8 @@
+{
+  "name": "Remix: 制造业物料用量智能计算器",
+  "description": "专为制造业设计的高精度物料用量智能计算工具，支持线材及PE胶袋的高精度核算。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
